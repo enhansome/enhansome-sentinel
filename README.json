@@ -74,7 +74,7 @@
                 "id": 203819248,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:26:00Z",
+                "last_commit": "2026-11-28T14:47:25Z",
                 "open_issues": 154,
                 "owner": "CS-SI",
                 "repo": "eodag",
@@ -564,7 +564,7 @@
                 "id": 336207338,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-20T12:28:06Z",
+                "last_commit": "2026-11-28T07:35:52Z",
                 "open_issues": 47,
                 "owner": "acolite",
                 "repo": "acolite",
@@ -786,7 +786,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:25:19.578Z",
+    "last_updated": "2026-11-28T18:07:36.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "curated list of awesome tools, tutorials and APIs for Copernicus Sentinel satellite data",
